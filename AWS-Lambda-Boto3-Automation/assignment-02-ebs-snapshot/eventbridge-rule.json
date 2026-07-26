@@ -1,0 +1,12 @@
+{
+  "Description": "EventBridge schedule (configure in console)",
+  "Name": "weekly-ebs-snapshot",
+  "ScheduleExpression": "rate(7 days)",
+  "State": "ENABLED",
+  "Targets": [
+    {
+      "Id": "EbsSnapshotLambda",
+      "Arn": "arn:aws:lambda:us-east-1:ACCOUNT_ID:function:ebs-snapshot-backup-cleanup"
+    }
+  ]
+}
