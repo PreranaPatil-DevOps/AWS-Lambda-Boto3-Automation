@@ -7,7 +7,7 @@ Complete end-to-end solutions for **4 graded assignments** using Python 3.12+, B
 
 | # | Assignment | Folder |
 |---|------------|--------|
-| 1 | Automated S3 Bucket Cleanup (objects older than 30 days) | [`assignment-01-s3-cleanup/`](assignment-01-s3-cleanup/) |
+| 1 | Automated S3 Bucket Cleanup (objects older than 30 days) | [`AWS-Lambda-Boto3-Automation/assignment-01-s3-cleanup](assignment-01-s3-cleanup/) |
 | 2 | Automated EBS Snapshot Creation and Cleanup | [`assignment-02-ebs-snapshot/`](assignment-02-ebs-snapshot/) |
 | 3 | Auto-Tagging EC2 Instances on Launch | [`assignment-03-ec2-autotag/`](assignment-03-ec2-autotag/) |
 | 4 | Daily AWS Cost Alert (Cost Explorer + SNS) | [`assignment-04-cost-alert/`](assignment-04-cost-alert/) |
